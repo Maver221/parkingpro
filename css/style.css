@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap');
+
+body {
+    font-family: 'Prompt', sans-serif;
+    background-color: #0f172a; /* พื้นหลังดำ */
+    color: #e2e8f0;
+}
+
+.navbar {
+    background-color: #1e293b;
+    border-bottom: 1px solid #334155;
+}
+
+.brand-text { font-weight: 700; color: #f8fafc; }
+
+.card-custom {
+    border: 1px solid #334155;
+    border-radius: 15px;
+    background: #1e293b;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    padding: 25px;
+    color: white;
+}
+
+/* --- ส่วนที่แก้ปัญหาตัวหนังสืออ่านยาก --- */
+.form-control, .form-select {
+    background-color: #0f172a !important; /* พื้นช่องกรอกสีดำเข้ม */
+    border: 1px solid #475569 !important;
+    color: #ffffff !important; /* ตัวหนังสือสีขาวชัดเจน */
+}
+
+.form-control::placeholder {
+    color: #94a3b8 !important; /* คำใบ้ (เช่น กรอกโค้ด) สีเทาสว่าง */
+    opacity: 1;
+}
+
+.form-control:focus {
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 0.25rem rgba(59, 130, 246, 0.25) !important;
+}
+
+/* --- ปุ่มเลือกเมนูเติมเงิน (เลียนแบบรูปตัวอย่าง) --- */
+.topup-option {
+    cursor: pointer;
+    border: 2px solid #334155;
+    background-color: #1e293b;
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.3s;
+    text-align: center;
+    color: #94a3b8;
+}
+
+.topup-option:hover {
+    background-color: #334155;
+    color: white;
+}
+
+.topup-option.active {
+    border-color: #3b82f6; /* สีฟ้า */
+    background-color: #1e3a8a; /* พื้นหลังน้ำเงินเข้ม */
+    color: white;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.4);
+}
+
+.topup-icon {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+/* ปุ่มกดทั่วไป */
+.btn-primary-custom {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    border: none;
+    color: white;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+/* ===== SLOT GRID ===== */
+.slot-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+    gap: 16px;
+}
+
+.slot-box {
+    height: 70px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    user-select: none;
+}
+
+/* ว่าง */
+.slot-available {
+    background: rgba(40, 167, 69, 0.15);
+    border: 2px solid #28a745;
+    color: #28a745;
+}
+
+/* ถูกจอง */
+.slot-booked {
+    background: rgba(220, 53, 69, 0.15);
+    border: 2px solid #dc3545;
+    color: #dc3545;
+    cursor: not-allowed;
+}
+
+/* เลือกแล้ว */
+.slot-selected {
+    background: rgba(13, 110, 253, 0.25);
+    border: 2px solid #0d6efd;
+    color: #0d6efd;
+    transform: scale(1.06);
+}
+

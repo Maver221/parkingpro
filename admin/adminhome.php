@@ -1,0 +1,40 @@
+<?php
+    require '../includes/db.php';
+    if ($_SESSION['role'] != 'admin') header("Location: ../adminhome.php");
+    $path = '../';
+?>
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <?php include '../includes/navbar.php'; ?>
+
+    <div class="container-fluid">
+        <div class="row">
+
+            <!-- เมนูด้านขวา -->
+            <div class="col-md-3 bg-dark text-white vh-100 p-3">
+                <h5 class="mb-4">Admin Menu</h5>
+                <ul class="nav flex-column">
+                    <li class="nav-item"><a class="nav-link text-white" href="users.php">จัดการผู้ใช้</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="vehicle_types.php">จัดการประเภทรถ</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="zones.php">จัดการโซน</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="topup_codes.php">โค้ดเติมเงิน</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="editslot.php">จัดการ SLOT</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="reserve.php">การจอง</a></li>
+                </ul>
+            </div>
+
+            <!-- เนื้อหา -->
+            <div class="col-md-9 p-4">
+                <h2>Admin Dashboard</h2>
+                <p>ยินดีต้อนรับแอดมิน 🧠</p>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
